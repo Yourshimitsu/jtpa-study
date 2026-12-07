@@ -1,0 +1,8 @@
+catboost==1.2.10
+econml==0.17.1
+matplotlib==3.10.6
+numpy==2.3.3
+optuna==4.7.0
+pandas==2.3.2
+scikit-learn==1.7.1
+scipy==1.16.2

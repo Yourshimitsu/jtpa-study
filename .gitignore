@@ -1,0 +1,6 @@
+/data/
+/results/smoke/
+/.venv/
+__pycache__/
+*.py[cod]
+/catboost_info/
